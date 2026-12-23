@@ -1,0 +1,48 @@
+{
+  "name": "slidev-addon-plandalf",
+  "version": "1.0.0",
+  "description": "Buy buttons, Checkouts and Deadline timers for Slidev talks and webinars",
+  "author": "Mitchell Flindell",
+  "license": "MIT",
+  "repository": "github:plandalf/slidev-addon-plandalf",
+  "type": "module",
+  "keywords": [
+    "slidev-addon",
+    "slidev",
+    "plandalf"
+  ],
+  "engines": {
+    "slidev": "53.x"
+  },
+  "files": [
+    "components",
+    "setup",
+    "src",
+    "logo.png",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "vue-tsc --noEmit"
+  },
+  "peerDependencies": {
+    "@slidev/client": "53.x",
+    "@slidev/types": "53.x",
+    "vue": "^3.5.0"
+  },
+  "devDependencies": {
+    "@slidev/cli": "53.5.2",
+    "@slidev/client": "53.5.2",
+    "@types/file-saver": "^2.0.7",
+    "@types/node": "^24",
+    "happy-dom": "^20",
+    "prettier": "^3",
+    "typescript": "~5.9.3",
+    "vitest": "^4",
+    "vue": "^3.5.0",
+    "vue-tsc": "^3"
+  },
+  "dependencies": {
+    "@vue/compiler-dom": "^3.5.47"
+  }
+}
